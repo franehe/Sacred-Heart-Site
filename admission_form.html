@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <!--Site Title--><title>Admission Form - Sacred Heart School of Cavite</title>
+        <link rel="icon" type="image/x-icon" href="favicon.ico">
+          </head>
+     <!--Link css/script file to reduce file bloat-->
+     <link rel="stylesheet" href="style.css">
+     <script src="script.js"></script>
+     <!--^ Calls CSS/js File-->
+     <body class="adminform">
+     <section class="adminform">
+         <!--Top (Logo, School Name, Etc.)-->
+             <section class="site_top">
+                 <img src="logo.png">
+                 <h1>Sacred Heart School of Cavite</h1>
+                 <img id="arlogo" src="arlogo.png"> 
+             </section>
+         <!--END_Top (Logo, School Name, Etc.)-->
+ 
+             
+         <div><!--navbar-->
+             <section class="navbar">
+                 
+                 <div id="left_end_nav">
+                     <a href="index.html"><button>Home</button></a>
+                 </div>
+                 <div>
+                     <a href="about.html"><button>About Us</button></a>
+                 </div>
+                 <div>
+                     <a href="administration.html"><button>Administration</button>
+                 </div>
+                 <div>
+                     <a href="admission.html"><button>Admission</button>
+                 </div>
+                 <div>
+                     <a href="Contact.html"><button>Contact Us</button></a>
+                 </div>
+                 <div id="right_end_nav">
+                     <a href="https://sscr.edu"><button >SSC-R</button></a>
+                 </div> 
+             </section>
+         </div><!--END_navbar-->
+         </section>
+
+         <!---->
+    <div>
+         <section class="form">
+             <!-- Tab links -->
+             <center><h1>Admission Form</h1></center>
+<div class="tab">
+    <button class="tablinks active" onclick="openCity(event, 'Personal_Info')">Personal Information</button>
+    <button class="tablinks" onclick="openCity(event, 'Parents_Info')">Parents Information</button>
+    <button class="tablinks" onclick="openCity(event, 'Education_Info')">Education</button>
+  </div>
+  
+  <!-- Tab content -->
+  <div id="Personal_Info" class="tabcontent" style="display:block;">
+    <h2>Personal Information</h2>
+
+<form action="/action_page.php">
+  <label for="lname">Last name: </label>
+  <input type="text" id="lname" name="lname" style="width:250px;">
+  <label for="fname">First name: </label>
+  <input type="text" id="fname" name="fname" style="width:250px;">
+  <label for="mname">Middle name: </label>
+  <input type="text" id="mname" name="mname" style="width:250px;">
+<section>
+    <p>Entrance Category, Please tick/check</p>
+  <input type="radio" id="GR11" name="Entrance_Cat" value="Grade 11">
+  <label for="GR11">Grade 11</label>
+  <input type="radio" id="GR12" name="Entrance_Cat" value="Grade 12">
+  <label for="GR12">Grade 12</label>
+  <input type="radio" id="Transferee" name="Entrance_Cat" value="Transferee">
+  <label for="Transferee">Transferee</label>
+  <input type="radio" id="Returnee" name="Entrance_Cat" value="Returnee">
+  <label for="Returnee">Returnee</label>
+  <input type="radio" id="SecTrackTaker" name="Entrance_Cat" value="Second Track Taker">
+  <label for="SecTrackTaker">Second Track Taker</label>
+  <p>Educational Service Contracting(ESC):</p>
+  <input type="radio" id="ESC_With" name="EduServiceContracting" value="ESC=With">
+  <label for="ESC_With">With, </label>
+  <label for="ESC_No">ESC No.: </label>
+  <input type="text" id="ESC_No" name="ESC_No">
+  <input type="radio" id="ESC_Without" name="EduServiceContracting" value="ESC=Without">
+  <label for="ESC_Without">Without </label>
+  <!---->
+  <br><br><br>
+  <label for="Track">Track: </label>
+  <input type="text" id="Track" name="Track">
+  <label for="Strand">Strand: </label>
+  <input type="text" id="Strand" name="Strand">
+  <label for="LRN">LRN No.: </label>
+  <input type="text" id="LRN" name="LRN">
+
+  <br><br><br>
+
+  <label for="Tel_Num">Tel No.: </label>
+  <input type="text" id="Tel_Num" name="Tel_Num">
+  <label for="Mobile_Num">Mobile No.: </label>
+  <input type="text" id="Mobile_Num" name="Mobile_Num">
+  <label for="email">Email: </label>
+  <input type="text" id="email" name="email">
+
+  <br><br><br>
+
+  <label for="Curr_Add">Current Address: </label>
+  <input type="text" id="Curr_Add" name="Curr_Add" style="width:400px;"> 
+  <br><br>
+  <label for="Prov_Add">Provincial Address <br>(If different from present address): </label>
+  <input type="text" id="Prov_Add" name="Prov_Add" style="width:400px;"> 
+  <br><br>
+  <p>Sex</p>
+  <input type="radio" id="Male" name="Sex" value="Male">
+  <label for="Male">Male</label>
+  <input type="radio" id="Female" name="Sex" value="Female">
+  <label for="Female">Female</label>
+  <p>Birthday</p>
+  <input type="date" id="Birthday" name="Birthday">
+  <label for="placeofbirth">Place of Birth:</label>
+  <input type="text" id="placeofbirth" name="placeofbirth">
+  <p>Status:</p>
+  <input type="radio" id="Single" name="Status" value="Single">
+  <label for="Male">Single</label>
+  <input type="radio" id="Married" name="Status" value="Married">
+  <label for="Female">Married</label>
+  <br><br>
+  <label for="Nationality">Nationality: </label>
+  <input type="text" id="Nationality" name="Nationality" style="width:250px;"> 
+  
+  <label for="Citizenship">Citizenship: </label>
+  <input type="text" id="Citizenship" name="Citizenship" style="width:250px;">
+  <br><br><!--religion--> 
+  <label for="Religion_frombirth">Religion From Birth: </label>
+  <input type="text" id="Religion_frombirth" name="Religion_frombirth" style="width:250px;">
+  <label for="Current_Religion">Current Religion: </label>
+  <input type="text" id="Current_Religion" name="Current_Religion" style="width:250px;"> 
+  
+ 
+</form>
+  </div>
+  
+  <div id="Parents_Info" class="tabcontent" class="parents">
+    <center><h2>Parents Information</h2></center>
+    <br>
+   
+    
+    <section>
+    <b>Name:</b>
+    <br>
+    <label for="Father_name">Father: </label>
+    <input style="margin-left:auto; width:300px;" type="text" id="Father_name" name="Father_name">
+    <label for="Mother_name">Mother: </label>
+    <input style="margin-left:auto; width:300px;" type="text" id="Mother_name" name="Mother_name" >
+    </section>
+    <section><br>
+    <b>Date of Birth:</b>
+    <br>
+    <label for="Father_DOB">Father: </label>
+    
+    <input style="margin-left:auto; width:300px;" type="date" id="Father_DOB" name="Father_DOB">
+    <label for="Mother_DOB">Mother: </label>
+    <input style="margin-left:auto; width:300px;" type="date" id="Mother_DOB" name="Mother_DOB" >
+    </section><br>
+    <section>
+    <b>Place of Birth:</b>
+    <br>
+    <label for="Father_POB">Father: </label>
+    <input style="margin-left:auto; width:300px;" type="text" id="Father_POB" name="Father_POB">
+    <label for="Mother_POB">Mother: </label>
+    <input style="margin-left:auto; width:300px;" type="text" id="Mother_POB" name="Mother_POB" >
+    </section><br>
+    <section>
+    <b>Current Address:</b>
+    <br>
+    <label for="Father_CA">Father: </label>
+    <input style="margin-left:auto; width:300px;" type="text" id="Father_CA" name="Father_CA">
+    <label for="Mother_CA">Mother: </label>
+    <input style="margin-left:auto; width:300px;" type="text" id="Mother_CA" name="Mother_CA" >
+    </section><br>
+    <section>
+    <b>Permanent Address:</b>
+    <br>
+    <label for="Father_PA">Father: </label>
+    <input style="margin-left:auto; width:300px;" type="text" id="Father_PA" name="Father_PA">
+    <label for="Mother_PA">Mother: </label>
+    <input style="margin-left:auto; width:300px;" type="text" id="Mother_PA" name="Mother_PA" >
+    </section><br>
+    <section>
+    <b>Landline:</b>
+    <br>
+    <label for="Father_Landline">Father: </label>
+    <input style="margin-left:auto; width:300px;" type="text" id="Father_Landline" name="Father_Landline">
+    <label for="Mother_Landline">Mother: </label>
+    <input style="margin-left:auto; width:300px;" type="text" id="Mother_Landline" name="Mother_Landline" >
+    </section><br>
+    <section>
+    <b>Cellphone:</b>
+    <br>
+    <label for="Father_Mobile">Father: </label>
+    <input style="margin-left:auto; width:300px;" type="text" id="Father_Mobile" name="Father_Mobile">
+    <label for="Mother_Mobile">Mother: </label>
+    <input style="margin-left:auto; width:300px;" type="text" id="Mother_Mobile" name="Mother_Mobile" >
+    </section><br>
+    <section>
+    <b>Email:</b>
+    <br>
+    <label for="Father_Email">Father: </label>
+    <input style="margin-left:auto; width:300px;" type="text" id="Father_Email" name="Father_Email">
+    <label for="Mother_Email">Mother: </label>
+    <input style="margin-left:auto; width:300px;" type="text" id="Mother_Email" name="Mother_Email" >
+    </section><br>
+    <section>
+    <b>Highest Education Attainment:</b>
+    <br>
+    <label for="Father_HighestEduAttainment">Father: </label>
+    <input style="margin-left:auto; width:300px;" type="text" id="Father_HighestEduAttainment" name="HighestEduAttainment">
+    <label for="Mother_HighestEduAttainment">Mother: </label>
+    <input style="margin-left:auto; width:300px;" type="text" id="Mother_HighestEduAttainment" name="Mother_HighestEduAttainment" >
+    </section><br>
+    <section>
+    <b>Degrees Obtained:</b>
+    <br>
+    <label for="Father_Degrees">Father: </label>
+    <input style="margin-left:auto; width:300px;" type="text" id="Father_Degrees" name="Father_Degrees">
+    <label for="Mother_Degrees">Mother: </label>
+    <input style="margin-left:auto; width:300px;" type="text" id="Mother_Degrees" name="Mother_Degrees" >
+    </section><br>
+    <section>
+    <b>Occupation:</b>
+    <br>
+    <label for="Father_Occupation">Father: </label>
+    <input style="margin-left:auto; width:300px;" type="text" id="Father_Occupation" name="Father_Occupation">
+    <label for="Mother_Occupation">Mother: </label>
+    <input style="margin-left:auto; width:300px;" type="text" id="Mother_Occupation" name="Mother_Occupation" >
+    </section><br>    
+    <section>
+    <b>Work/Business Address:</b>
+    <br>
+    <label for="Father_WorkAddress">Father: </label>
+    <input style="margin-left:auto; width:300px;" type="text" id="Father_WorkAddress" name="Father_WorkAddress">
+    <label for="Mother_WorkAddress">Mother: </label>
+    <input style="margin-left:auto; width:300px;" type="text" id="Mother_WorkAddress" name="Mother_WorkAddress">
+    </section><br>
+    <section>
+    <b>Work/Business Telephone:</b>
+    <br>
+    <label for="Father_WorkTel">Father: </label>
+    <input style="margin-left:auto; width:300px;" type="text" id="Father_WorkTel" name="Father_WorkTel">
+    <label for="Mother_WorkTel">Mother: </label>
+    <input style="margin-left:auto; width:300px;" type="text" id="Mother_WorkTel" name="Mother_WorkTel">
+    </section><br>
+    <section>
+    <b>Monthly Income:</b>
+    <br>
+    <label for="Father_MonthlyIncome">Father: </label>
+    <input style="margin-left:auto; width:300px;" type="text" id="Father_MonthlyIncome" name="Father_MonthlyIncome">
+    <label for="Mother_MonthlyIncome">Mother: </label>
+    <input style="margin-left:auto; width:300px;" type="text" id="Mother_MonthlyIncome" name="Mother_MonthlyIncome">
+    </section><br>
+    <section>
+    <b>Languages Spoken:</b>
+    <br>
+    <label for="Father_Lang">Father: </label>
+    <input style="margin-left:auto; width:300px;" type="text" id="Father_Lang" name="Father_Lang">
+    <label for="Mother_Lang">Mother: </label>
+    <input style="margin-left:auto; width:300px;" type="text" id="Mother_Lang" name="Mother_Lang">
+    </section><br><br>
+    <section>
+    <b>If deceased, age and what year he/she died:</b>
+    <br>
+    <label for="Father_Dec">Father: </label>
+    <input style="margin-left:auto; width:300px;" type="text" id="Father_Dec" name="Father_Dec">
+    <label for="Mother_Lang">Mother: </label>
+    <input style="margin-left:auto; width:300px;" type="text" id="Mother_Dec" name="Mother_Dec">
+    </section><br><br>
+    <section>
+    <b>Contact Phone Incase of Emergency:</b>
+    <input style="margin-left:auto; width:350px;" type="text" id="Contact_Emergency" name="Contact_Emergency">
+    </section>
+    <section>
+    <b>Relationship with student:</b>
+    <input style="margin-left:auto; width:350px;" type="text" id="Relationship_wStudent" name="Relationship_wStudent">
+    </section><br>
+    <section>
+    <b>Telephone No.:</b>
+    <input style="margin-left:auto; width:350px;" type="text" id="Emergency_Tel_No" name="Emergency_Tel_No">
+    <b>Mobile Phone No.:</b>
+    <input style="margin-left:auto; width:350px;" type="text" id="Emergency_Mobile_No" name="Emergency_Mobile_No">
+    </section><br>
+    <section>
+    <b>Address:</b>
+    <input style="margin-left:auto; width:750px;" type="text" id="Emergency_Address" name="Emergency_Address">
+    </section><br>
+
+  </div>
+  
+  <div id="Education_Info" class="tabcontent">
+    <center><h2>Education</h2></center>
+    <center><p>Name of School, Address and Year Graduated</p></center>
+    <form>
+  <label for="Elementary">Elementary: </label>
+  <input type="text" id="Elementary" name="Elementary" style="width:350px; height:30px;">
+  <label for="Elementary_Address">Address: </label>
+  <input type="text" id="Elementary_Address" name="Elementary_Address" style="width:350px; height:30px;">
+  <label for="Elementary_YearGrad">Year Graduated: </label>
+  <input type="text" id="Elementary_YearGrad" name="Elementary_YearGrad" style="width:150px; height:30px;">
+  <br><br>
+  <label for="JHS">Junior High School: </label>
+  <input type="text" id="JHS" name="JHS" style="width:350px; height:30px;">
+  <label for="JHS_Address">Address: </label>
+  <input type="text" id="JHS_Address" name="JHS_Address" style="width:350px; height:30px;">
+  <label for="Elementary_YearGrad">Year Graduated: </label>
+  <input type="text" id="JHS_YearGrad" name="JHS_YearGrad" style="width:150px; height:30px;">
+  <br><br>
+  <label for="SHS">Senior High School: </label>
+  <input type="text" id="SHS" name="SHS" style="width:350px; height:30px;">
+  <label for="SHS_Address">Address: </label>
+  <input type="text" id="SHS_Address" name="SHS_Address" style="width:350px; height:30px;">
+  <label for="SHS_YearGrad">Year Graduated: </label>
+  <input type="text" id="SHS_YearGrad" name="SHS_YearGrad" style="width:150px; height:30px;">
+    <br><br>
+  <label for="School_Awards">School Awards (if any): </label>
+  <input type="text" id="School_Awards" name="School_Awards" style="width:50%; height:30px;">
+<p>Sources of financial support for education Senior High School (Check all applicable)</p>
+ <input type="checkbox" id="Parents" name="Financial_Support" value="Parents">
+<label for="Parents">Parents</label>
+ <input type="checkbox" id="siblings" name="Financial_Support" value="Sibling">
+<label for="sibling">Brother/Sister</label>
+ <input type="checkbox" id="Relatives" name="Financial_Support" value="Relatives">
+<label for="Relatives">Relatives</label>
+ <input type="checkbox" id="Scholarship" name="Financial_Support" value="Scholarship">
+<label for="Scholarship">Scholarship</label>
+<input type="checkbox" id="Other_cb" name="Financial_Support" value="Other_cb">
+<label for="Other">Other: Please specify</label>
+<input type="text" id="Other" name="Financial_Support" style="width:350px; height:30px;">
+</form>
+</div>
+         </section>
+         <br><br><center><input type="submit" value="Submit" style="margin-bottom:20px; color:white; border:0; font-size:20px; background-color:red; height: 50px; width: 125px;"></center>
+    </div>
+</html>
